@@ -60,7 +60,7 @@ FinGuard ID dirancang sebagai showcase aplikasi peringatan dini yang dapat diado
 | Audit Multikolinearitas (VIF) | Seluruh fitur < 10 | **VIF maks 6,01** (13 fitur numerik & flag) | ✅ |
 | Fairness Audit (Selisih MAE) | Gender & Pekerjaan ≤ 5 hari | **Gender 0,01 hari** · **Pekerjaan 1,07 hari** | ✅ |
 | Kepatuhan 4 Aturan OJK | 100% debitur berlabel | **100%** | ✅ |
-| Ilustrasi Dampak Bisnis 6 Bulan | Penurunan ≥ 35% / ±Rp3,20 M | **−34,7% / Rp3,17 M** (cakupan test `|error| ≤ 15 hari` = 69,4%) | ≈ *(ilustrasi)* |
+| Ilustrasi Dampak Bisnis 6 Bulan | Penurunan ≥ 35% / ±Rp3,20 M | **−34,7% / Rp3,17 M** (cakupan test error ≤ 15 hari = 69,4%) | ≈ *(ilustrasi)* |
 
 * **Simulasi Before vs After (409 debitur test prediksi DPD 31–90 hari):** Rata-rata prediksi DPD turun **55,7 → 24,8 hari**, DSR turun **91% → 24%**, **78,7%** (322 debitur) menemukan opsi tenor aman (terbanyak 6–9 bulan), dan 21,3% memerlukan penanganan lain (hanya 7 debitur yang butuh potongan pokok `max_principal_ojk`, median 5,8%).
 
