@@ -12,6 +12,7 @@ Final Project Hacktiv8 Full-Time Data Science (FTDS) · **Batch HCK-045**
 - Rizqullah Anjar Pradana
 
 Acuan: `Final_Project_Proposal_FinGuardID_v5.pdf`
+Deployments: [FinGuardID](https://finguardid.streamlit.app/)
 
 ---
 
